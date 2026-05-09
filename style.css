@@ -1,0 +1,126 @@
+/*=============== GOOGLE FONTS ===============*/
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600&display=swap");
+
+/*=============== VARIABLES CSS ===============*/
+:root {
+  --header-height: 3.5rem;
+
+  /*========== Colors ==========*/
+  /*Color mode HSL(hue, saturation, lightness)*/
+  /* 
+      Change favorite color
+      Default: hsl(255, 90%, 60%)
+      Orange: hsl(14, 90%, 60%) - Blue: hsl(210, 90%, 50%)
+      Pink: hsl(356, 100%, 65%) - Green: hsl(162, 90%, 40%)
+
+      For more colors visit: https://colors.dopely.top/color-pedia
+      -> Choose any color 
+      -> Click on tab (Color Conversion)
+      -> Copy the color mode (HSL)
+  */
+  --hue: 255;
+  --first-color: hsl(var(--hue), 90%, 40%);
+  --first-color-alt: hsl(var(--hue), 82%, 56%);
+  --first-color-light: hsl(var(--hue), 40%, 80%);
+  --title-color: hsl(var(--hue), 24%, 16%);
+  --text-color: hsl(var(--hue), 8%, 45%);
+  --text-color-light: hsl(var(--hue), 8%, 60%);
+  --white-color: hsl(0, 0%, 100%);
+  --body-color: hsl(0, 0%, 100%);
+  --container-color: hsl(0, 0%, 100%);
+  --shadow-color: hsla(var(--hue), 90%, 30%, .1);
+
+  /*========== Font and typography ==========*/
+  /*.5rem = 8px | 1rem = 16px ...*/
+  --body-font: "Syne", sans-serif;
+  --biggest-font-size: 2rem;
+  --h1-font-size: 1.5rem;
+  --h2-font-size: 1.25rem;
+  --h3-font-size: 1rem;
+  --normal-font-size: .938rem;
+  --small-font-size: .813rem;
+  --smaller-font-size: .75rem;
+
+  /*========== Font weight ==========*/
+  --font-regular: 400;
+  --font-medium: 500;
+  --font-semi-bold: 600;
+
+  /*========== z index ==========*/
+  --z-tooltip: 10;
+  --z-fixed: 100;
+  --z-modal: 1000;
+}
+
+*{
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+    /* background: url(img/cloud.webp); */
+}
+body{
+    background: url(img/cloud.webp);
+}
+
+.container{
+    /* width: 100%; */
+    /* height: 100vh; */
+    /* background-color:hsl(185, 90%, 50%); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.weather-container{
+    color: var(--white-color);
+    width: 40rem;
+    height: 30rem;
+    border-radius: 1rem;
+    margin-top: 3rem;
+    background-image: url("https://images.unsplash.com/photo-1506748686214-e9df14d4d9d0?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1350&q=80");
+}
+
+.temp{
+    font-size: 4.5rem;
+    margin-top: 3.5rem;
+    margin-left: 1.5rem;
+}
+
+.time-loc{
+    font-size: 2rem;
+    margin-left: 1.5rem;
+}
+
+.condition{
+    margin: 0.5rem;
+    margin-left: 1.5rem;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.search-area{
+    background-color: var(--white-color);
+    border: none;
+    width: 20rem;
+    height: 2rem;
+    display: inline-block;
+    border-radius: 0.8rem;
+    padding-left: 0.2rem;
+}
+
+.search-button{
+    background-color: hsl(0, 0%, 0%);
+    color: var(--white-color);
+    border-radius: 0.8rem;
+    border: none;
+    width: 7rem;
+    height: 2rem;
+    outline: none;
+    cursor: pointer;
+}
+
+
